@@ -31,5 +31,6 @@ Long-term Objectives:
 - Secure bank savings for homeless person's future. Auto deposit function with security preventing homeless from accessing funds until proven future record progress - Financial Management committee.
 - Job opportunity section - Quick Job postings, Professional Job postings - using Google Maps API integration.
 - Once platform proves success in our local community by example, project will be expanded to support national, and international; allowing developers to modify code in accordance to local state/country laws and existing homeless support services/systems.
+- Setup Financial/Capital investment market.
 
 
